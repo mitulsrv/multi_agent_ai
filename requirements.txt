@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sse-starlette==3.0.2
+motor
+chromadb
+python-dotenv
+pydantic
+openai
+requests
+typing-extensions
